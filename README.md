@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="weft8-hardware — Weft-8 on real silicon — a C port of the Loom's 8-bit machine, an Arduino/ESP32 sketch and a parity harness." width="100%">
+  <img src="assets/readme/card.svg" alt="weft8-hardware: Weft-8 on real silicon - a C port of the Loom's 8-bit machine, an Arduino/ESP32 sketch and a parity harness." width="100%">
 </p>
 <!-- visual:end -->
 
