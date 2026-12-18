@@ -36,3 +36,6 @@ jobs:
 
       - name: The corpus, the C source and the page
         run: node test-node.js
+
+      - name: The browser end of the wire (framing, CRC, timeout, fake board)
+        run: node test-link.js

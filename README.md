@@ -14,6 +14,14 @@
 
 <!-- shot:end -->
 
+**The wire to a real board, and what can be proved without one.** `docs/play/link.js` is the
+browser end of P2-08: a WebUSB or WebSerial transport, a length-prefixed CRC-16 frame so a
+half-read program is never executed, a timeout that actually fires, and a fake device that runs
+the real VM — so `node test-link.js` sends every corpus program over a simulated wire and
+compares what comes back with what the page computed (25 assertions). The board side is the
+Arduino/ESP32 sketch: it needs the Arduino toolchain and the board, neither of which the machine
+that wrote this had, so it is specified in `docs/WIRE.md` rather than written.
+
 **The Loom's 8-bit machine, in C — and a bench that proves it is the same machine.**
 
 [![Live bench](https://img.shields.io/badge/live-the%20parity%20bench-6ee7a0?style=flat-square&labelColor=0b1f14)](https://drsamonline.github.io/weft8-hardware/)
